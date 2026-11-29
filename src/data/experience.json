@@ -49,10 +49,21 @@
             ],
             "highlights": [
               {
-                "text": "Aligned native Vulkan 3D overlay rendering with Unity by bridging the headset's built-in engine via external textures and shared swapchains for cross-engine rendering."
+                "text": "Migrated the game engine onto the XR Overlay Service and controlled the render pipeline using Vulkan."
               },
               {
-                "text": "Developed and maintained the 2D overlay compositor and OpenGL rendering pipeline for XR system menu rendering."
+                "text": "Profiled performance with Snapdragon Profiler and debugged graphics issues using RenderDoc."
+              },
+              {
+                "text": "Implemented Application SpaceWarp extensions for Unity Engine (2023, 6000)."
+              },
+              {
+                "text": "Implemented Android XR system menu features in Kotlin and Java."
+              },
+              {
+                "text": "Investigated and reported a Unity XR Vulkan multiview command buffer memory leak bug.",
+                "linkText": "UUM-96239",
+                "linkUrl": "https://issuetracker.unity.com/issues/1511"
               }
             ]
           }
