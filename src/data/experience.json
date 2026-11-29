@@ -12,7 +12,14 @@
             "organization": "Google",
             "organizationUrl": "https://blog.google/alphabet/",
             "location": "New Taipei City, Taiwan",
-            "highlights": []
+            "highlights": [
+              {
+                "text": "Owned the end-to-end touchpad input pipeline for XREAL AURA (Android XR) from bring-up to launch—integrating Android InputFlinger events, gesture recognition, and multi-finger system navigation through to OpenXR."
+              },
+              {
+                "text": "Contributed to the Android XR input architecture and late-stage stabilization through launch for Samsung Galaxy XR."
+              }
+            ]
           },
           {
             "period": "June 2023 ~ February 2025",
