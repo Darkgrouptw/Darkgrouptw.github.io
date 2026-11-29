@@ -37,12 +37,6 @@
       "url": "https://www.linkedin.com/in/jin-yang-lin/",
       "type": "linkedin",
       "disabled": false
-    },
-    {
-      "label": "Facebook",
-      "url": "https://www.facebook.com/abchopeflyhigh",
-      "type": "facebook",
-      "disabled": true
     }
   ]
 }

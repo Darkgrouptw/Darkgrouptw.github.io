@@ -136,7 +136,11 @@ export function HeroSection({ profile }: HeroSectionProps) {
 
           {/* Other Links Panel */}
           {activePanel === 'links' && (
-            <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-3">
+            <div
+              className={`mt-6 grid grid-cols-1 gap-3 ${
+                profile.links.length === 2 ? 'sm:grid-cols-2' : 'sm:grid-cols-3'
+              }`}
+            >
               {profile.links.map((link) => {
                 if (link.disabled) {
                   return (

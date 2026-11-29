@@ -61,6 +61,14 @@ export interface ExperienceSection {
   columns: TimelineColumn[];
 }
 
+export interface DocumentLink {
+  url?: string;
+  disabled?: boolean;
+  note?: string;
+}
+
+export type DocumentEntry = string | DocumentLink;
+
 export interface PortfolioProject {
   id: string;
   title: string;
@@ -71,7 +79,7 @@ export interface PortfolioProject {
   videoLinks: string[];
   code: string;
   demo: string;
-  documents: Record<string, string>;
+  documents: Record<string, DocumentEntry>;
 }
 
 export interface PortfolioCategory {

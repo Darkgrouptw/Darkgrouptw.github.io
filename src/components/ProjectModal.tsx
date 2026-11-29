@@ -197,18 +197,34 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
               </div>
               <ul className="mt-2.5 space-y-1.5 text-sm">
                 {docEntries.length > 0 ? (
-                  docEntries.map(([label, url]) => (
-                    <li key={label}>
-                      <a
-                        href={resolveAssetUrl(url)}
-                        target="_blank"
-                        rel="noreferrer"
-                        className="text-[#50b4c8] hover:underline"
-                      >
-                        {label}
-                      </a>
-                    </li>
-                  ))
+                  docEntries.map(([label, entry]) => {
+                    const isDisabled =
+                      typeof entry === 'object' && (entry.disabled || !entry.url);
+                    const url = typeof entry === 'string' ? entry : (entry.url ?? '');
+                    const note = typeof entry === 'object' ? entry.note : undefined;
+
+                    if (isDisabled) {
+                      return (
+                        <li key={label} className="text-slate-500">
+                          <span className="font-medium text-slate-400">{label}</span>
+                          {note && <span className="mt-0.5 block text-xs text-slate-500">{note}</span>}
+                        </li>
+                      );
+                    }
+
+                    return (
+                      <li key={label}>
+                        <a
+                          href={resolveAssetUrl(url)}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="text-[#50b4c8] hover:underline"
+                        >
+                          {label}
+                        </a>
+                      </li>
+                    );
+                  })
                 ) : (
                   <li className="text-slate-500">N/A</li>
                 )}

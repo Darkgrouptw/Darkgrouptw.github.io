@@ -8,7 +8,7 @@
         "items": [
           {
             "period": "February 2025 ~ Now",
-            "title": "Software engineer",
+            "title": "Software Engineer",
             "organization": "Google",
             "organizationUrl": "https://blog.google/alphabet/",
             "location": "New Taipei City, Taiwan",
@@ -16,11 +16,21 @@
           },
           {
             "period": "June 2023 ~ February 2025",
-            "title": "Senior Graphics Software engineer",
+            "title": "Senior Graphics Software Engineer",
             "organization": "HTC",
             "organizationUrl": "https://www.htc.com/us/",
             "location": "New Taipei City, Taiwan",
-            "highlights": []
+            "highlights": [
+              {
+                "text": "Contributed to VIVE XR Elite and VIVE Focus Vision headsets."
+              },
+              {
+                "text": "Developed and maintained the 2D overlay compositor and OpenGL rendering pipeline."
+              },
+              {
+                "text": "Aligned 3D overlay native Vulkan graphics rendering with Unity."
+              }
+            ]
           }
         ]
       }
@@ -44,34 +54,34 @@
                 "label": "Graphics",
                 "bullets": [
                   {
-                    "text": "Debug with RenderDoc in a unity bug of OpenGL ES on Android.",
+                    "text": "Debugged a Unity OpenGL ES rendering bug on Android using RenderDoc.",
                     "linkText": "Case 1323558",
                     "linkUrl": "https://issuetracker.unity3d.com/issues/texture-is-offset-to-one-side-on-some-devices-with-adreno-gpu-when-using-shader-with-texcoord"
                   },
-                  { "text": "Porting PC game to Playstation Console Game (PSSL)." },
-                  { "text": "Implement customize shadow map with Render Feature in Universal Render Pipeline." },
-                  { "text": "Extend Unity Beautify to customize some effect (e.g. Make different glare setting on specific role)." },
-                  { "text": "Implement the unit, particle and line render pool system to fasten the system." },
-                  { "text": "Optimize post-processing (e.g. bloom), customize shader on characters (Toon, dissolve)." },
-                  { "text": "Fixed some shaders with z write and stencil that may z write effect not working." },
-                  { "text": "Implement weather system (e.g. color grading, fog, ambient color) and it can be edited in editor mode." }
+                  { "text": "Ported PC game shaders to PlayStation consoles (PSSL)." },
+                  { "text": "Implemented custom shadow mapping using a Render Feature in Universal Render Pipeline (URP)." },
+                  { "text": "Extended Unity Beautify for custom post-processing effects (e.g., per-character glare settings)." },
+                  { "text": "Implemented object pooling for units, particles, and line renderers to improve runtime performance." },
+                  { "text": "Optimized post-processing effects (e.g., bloom) and wrote custom character shaders (toon, dissolve)." },
+                  { "text": "Fixed Z-write and stencil buffer issues in custom shaders." },
+                  { "text": "Implemented an editor-configurable weather system (color grading, fog, ambient lighting)." }
                 ]
               },
               {
                 "label": "Client",
                 "bullets": [
-                  { "text": "Porting PC game to Playstation 4 (Including Trophies, Save Data, Dialogs)." },
-                  { "text": "Porting PC game to Playstation 5 (Including PSN(UDS, Trophies), Save Data, Dialogs)." },
-                  { "text": "Using Flurry to collect data." }
+                  { "text": "Ported PC game to PlayStation 4 (Trophies, Save Data, System Dialogs)." },
+                  { "text": "Ported PC game to PlayStation 5 (PSN UDS, Trophies, Save Data, System Dialogs)." },
+                  { "text": "Integrated Flurry for telemetry and analytics collection." }
                 ]
               },
               {
                 "label": "Server",
                 "bullets": [
-                  { "text": "Implement Operation Server in Golang." },
-                  { "text": "Using HAProxy to do loading balance." },
-                  { "text": "Setup Mariadb and query SQL data in Golang." },
-                  { "text": "Decode SmartFoxServer Data in Golang." }
+                  { "text": "Implemented an operations server in Golang." },
+                  { "text": "Configured HAProxy for load balancing." },
+                  { "text": "Set up MariaDB and wrote SQL query layers in Golang." },
+                  { "text": "Implemented SmartFoxServer binary data decoding in Golang." }
                 ]
               }
             ]
@@ -89,11 +99,11 @@
         "items": [
           {
             "period": "January 2019 ~ April 2019",
-            "title": "Junior programmer (Industry-Academy Cooperation)",
+            "title": "Junior Programmer (Industry-Academia Collaboration)",
             "organization": "International Games System CO., LTD",
             "organizationUrl": "https://www.igs.com.tw/en/",
             "location": "Taipei, Taiwan",
-            "description": "Developed Shader tools in Speed Rider 5.",
+            "description": "Developed shader tools for Speed Driver 5.",
             "projectRef": {
               "categoryId": "Products",
               "projectId": "Products_Speed_Driver_5",
@@ -102,11 +112,11 @@
           },
           {
             "period": "January 2018 ~ July 2018",
-            "title": "Freelance software engineer",
+            "title": "Freelance Software Engineer",
             "organization": "XIANG SHANG GAME",
             "organizationUrl": "https://www.xsgames.com/en/",
             "location": "Taipei, Taiwan",
-            "description": "Developed game flow and animations in Taichi Link Slot Machines.",
+            "description": "Developed game flow and animations for TaiJi Link Slot Machine.",
             "projectRef": {
               "categoryId": "Products",
               "projectId": "Products_TaiJi_Link_Slot_Machine",
@@ -115,11 +125,11 @@
           },
           {
             "period": "September 2015 ~ August 2019",
-            "title": "Research assistant (Sophomore year through Master's graduation)",
+            "title": "Research Assistant (Sophomore Year through Master's Graduation)",
             "organization": "NTUST",
             "organizationUrl": "https://www.ntust.edu.tw/home.php?Lang=En",
             "location": "Taipei, Taiwan",
-            "description": "Developed minor webs and apps using SceneJS, Unity, Android Studio and Swift. (See the Portfolio section below)"
+            "description": "Developed web applications and mobile apps using SceneJS, Unity, Android Studio, and Swift. (See the Portfolio section below.)"
           }
         ]
       },
@@ -128,31 +138,18 @@
         "items": [
           {
             "period": "September 2017 ~ August 2019",
-            "title": "Master's degree in Computer Science",
+            "title": "Master's Degree in Computer Science",
             "organization": "NTUST",
             "organizationUrl": "https://www.ntust.edu.tw/home.php?Lang=En",
-            "location": "Taipei, Taiwan",
-            "description": "Obtaining master degree, I completed two researches:",
-            "highlights": [
-              {
-                "text": "Using Convolutional Neural Network to predict periodontal disease.",
-                "linkText": "See the Paper",
-                "linkUrl": "https://www.mdpi.com/1424-8220/19/24/5496"
-              },
-              {
-                "text": "Using optical coherence tomography to scan those portions under gums, and reconstruct to 3D models.",
-                "linkText": "See the Paper",
-                "linkUrl": "https://www.mdpi.com/1424-8220/19/19/4234/htm"
-              }
-            ]
+            "location": "Taipei, Taiwan"
           },
           {
             "period": "September 2014 ~ August 2017",
-            "title": "Bachelor of Science degree in Computer Science",
+            "title": "Bachelor of Science in Computer Science",
             "organization": "NTUST",
             "organizationUrl": "https://www.ntust.edu.tw/home.php?Lang=En",
             "location": "Taipei, Taiwan",
-            "description": "Signed up for courses on Unity3D, Maya, and mobile apps (Android and iOS) while working as a research assistant."
+            "description": "Completed coursework in Unity3D, Maya, and mobile app development (Android and iOS) while working as a research assistant."
           }
         ]
       }
