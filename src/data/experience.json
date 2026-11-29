@@ -22,13 +22,13 @@
             "location": "New Taipei City, Taiwan",
             "highlights": [
               {
+                "text": "Aligned native Vulkan 3D overlay rendering with Unity by bridging the headset's built-in engine via external textures and shared swapchains for cross-engine rendering."
+              },
+              {
+                "text": "Developed and maintained the 2D overlay compositor and OpenGL rendering pipeline for XR system menu rendering."
+              },
+              {
                 "text": "Contributed to VIVE XR Elite and VIVE Focus Vision headsets."
-              },
-              {
-                "text": "Developed and maintained the 2D overlay compositor and OpenGL rendering pipeline."
-              },
-              {
-                "text": "Aligned 3D overlay native Vulkan graphics rendering with Unity."
               }
             ]
           }

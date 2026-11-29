@@ -120,7 +120,7 @@ export function HeroSection({ profile }: HeroSectionProps) {
 
                 <div className="border-t border-white/10 pt-4 sm:border-t-0 sm:border-l sm:pt-0 sm:pl-6">
                   <h2 className="font-mono text-xs font-semibold tracking-wider text-slate-400 uppercase">
-                    Ok
+                    Familiar
                   </h2>
                   <ul className="mt-3 space-y-2 text-sm text-slate-300">
                     {profile.skills.ok.map((skill) => (

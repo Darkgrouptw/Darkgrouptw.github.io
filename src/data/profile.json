@@ -1,28 +1,28 @@
 {
   "name": "Jin-Yang Lin",
   "greeting": "Hi, I’m Jin-Yang Lin.",
-  "role": "I’m a gameplay programmer.",
-  "keywords": "Graphics, Shader, Render pipeline",
-  "subtitle": "Those three words are the best keywords that describe me.",
+  "role": "I’m a graphics & XR software engineer.",
+  "keywords": "Real-Time Graphics, XR Rendering, Render Pipelines",
+  "subtitle": "Three areas that best describe my engineering focus.",
   "skills": {
     "expert": [
-      "Unity3D (C#)",
-      "GLSL",
-      "C/C++ (QT / OpenGL / CUDA)",
-      "Python (Tensorflow)",
-      "OpenGL"
+      "C / C++",
+      "Vulkan / OpenGL (ES)",
+      "Unity (C# / URP)",
+      "GLSL / HLSL / PSSL",
+      "RenderDoc & GPU Profiling"
     ],
     "goodAt": [
-      "WebGL",
-      "HTML5",
-      "PHP",
-      "Qt"
+      "XR Compositor & Overlays",
+      "PlayStation (PS4 / PS5) Porting",
+      "CUDA",
+      "Python"
     ],
     "ok": [
-      "Android (Java)",
-      "iOS (Swift)",
-      "Javascript",
-      "jQuery"
+      "Golang",
+      "WebGL / TypeScript",
+      "Android / iOS",
+      "Qt"
     ]
   },
   "links": [
