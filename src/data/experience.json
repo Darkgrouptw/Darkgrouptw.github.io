@@ -91,7 +91,7 @@
                   {
                     "text": "Debugged a Unity OpenGL ES rendering bug on Android using RenderDoc.",
                     "linkText": "Case 1323558",
-                    "linkUrl": "https://issuetracker.unity3d.com/issues/texture-is-offset-to-one-side-on-some-devices-with-adreno-gpu-when-using-shader-with-texcoord"
+                    "linkUrl": "https://web.archive.org/web/20260612051259/https://issuetracker.unity3d.com/issues/texture-is-offset-to-one-side-on-some-devices-with-adreno-gpu-when-using-shader-with-texcoord"
                   },
                   { "text": "Ported PC game shaders to PlayStation consoles (PSSL)." },
                   { "text": "Implemented custom shadow mapping using a Render Feature in Universal Render Pipeline (URP)." },
