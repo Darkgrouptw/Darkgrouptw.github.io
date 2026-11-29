@@ -90,6 +90,22 @@ export function ExperienceSection({ sections, onOpenProject }: ExperienceSection
                         </span>
                       </div>
 
+                      {item.products && item.products.length > 0 && (
+                        <div className="mt-3 flex flex-wrap items-center gap-2">
+                          <span className="font-mono text-[11px] font-semibold tracking-wider text-slate-400 uppercase">
+                            Products
+                          </span>
+                          {item.products.map((product) => (
+                            <span
+                              key={product}
+                              className="rounded-md border border-[#50b4c8]/30 bg-[#50b4c8]/10 px-2.5 py-0.5 font-mono text-xs font-medium text-[#8fd8e6]"
+                            >
+                              {product}
+                            </span>
+                          ))}
+                        </div>
+                      )}
+
                       {item.description && (
                         <p className="mt-3 text-sm leading-relaxed text-slate-300">
                           {item.description}
@@ -97,7 +113,7 @@ export function ExperienceSection({ sections, onOpenProject }: ExperienceSection
                       )}
 
                       {item.highlights && item.highlights.length > 0 && (
-                        <ul className="mt-3 space-y-2 text-sm text-slate-300">
+                        <ul className="mt-3.5 list-disc space-y-2 pl-5 text-sm text-slate-300 marker:text-[#50b4c8]/70">
                           {item.highlights.map((hl, hIdx) => (
                             <li key={hIdx} className="leading-relaxed">
                               <span>{hl.text}</span>{' '}

@@ -44,6 +44,7 @@ export interface TimelineItem {
   organization: string;
   organizationUrl: string;
   location: string;
+  products?: string[];
   description?: string;
   highlights?: TimelineBullet[];
   groups?: TimelineGroup[];
