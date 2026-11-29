@@ -1,0 +1,719 @@
+[
+  {
+    "id": "Products",
+    "title": "Products",
+    "projects": [
+      {
+        "id": "Products_Heroine_Anthem_Zero_2_Scars_of_Memories",
+        "title": "Heroine Anthem Zero 2 Scars of Memories",
+        "images": [
+          "assets/portfolio/Products_Imgs/HA2_1.jpg",
+          "assets/portfolio/Products_Imgs/HA2_2.jpg",
+          "assets/portfolio/Products_Imgs/HA2_3.jpg",
+          "assets/portfolio/Products_Imgs/HA2_4.jpg"
+        ],
+        "description": "This is an 2D ARPG game with an epic story. It has a lot of dialog. I extend the post-processing tool (Unity Beautify) in dialog system, and customize shader on players.",
+        "moreDetails": [
+          "Extend post-processing tool in dialog system.",
+          "Optimize post-processing(e.g. bloom, anamorphic flares).",
+          "Customize shaders on players(e.g. dissolve, freeze, hit effect)."
+        ],
+        "hashTags": [
+          "Winking",
+          "PC",
+          "Shader Tools",
+          "Unity3D",
+          "Teamwork"
+        ],
+        "videoLinks": [
+          "https://www.youtube.com/watch?v=xMXhwCkondI",
+          "https://www.youtube.com/watch?v=meslzYfaDcU"
+        ],
+        "code": "",
+        "demo": "",
+        "documents": {
+          "Steam": "https://store.steampowered.com/app/787850/Heroine_Anthem_Zero_2__Scars_of_Memories/"
+        }
+      },
+      {
+        "id": "Products_Speed_Driver_5",
+        "title": "Speed Driver 5",
+        "images": [
+          "assets/portfolio/Products_Imgs/SD5_1.jpg",
+          "assets/portfolio/Products_Imgs/SD5_2.jpg",
+          "assets/portfolio/Products_Imgs/SD5_3.jpg",
+          "assets/portfolio/Products_Imgs/SD5_4.jpg",
+          "assets/portfolio/Products_Imgs/SD5_5.jpg"
+        ],
+        "description": "It's a racing game made in Unity3D. I was a junior programmer and focused on shader tool that the technical director can arrange the shader in shader pipline and artist can tune those shader parameters.",
+        "moreDetails": [
+          "Develop a customize shader tool with node editor.",
+          "Implement god ray.",
+          "Implement motion blur.",
+          "Implement color correction.",
+          "Implement heat distortion.",
+          "Export and import the shader setting from a JSON file.",
+          "Shorten the execution time in the game scene by downsampling."
+        ],
+        "hashTags": [
+          "IGS",
+          "Arcade",
+          "Shader Tools",
+          "Unity3D",
+          "Teamwork"
+        ],
+        "videoLinks": [
+          "https://www.youtube.com/watch?v=SDl320ufgcs",
+          "https://www.youtube.com/watch?v=4WiLH9jUhK0",
+          "https://www.youtube.com/watch?v=nkKncTbKQS4"
+        ],
+        "code": "",
+        "demo": "",
+        "documents": {
+          "Web(CN)": "https://www.speeddriver.cn/"
+        }
+      },
+      {
+        "id": "Products_TaiJi_Link_Slot_Machine",
+        "title": "TaiJi Link Slot Machine",
+        "images": [
+          "assets/portfolio/Products_Imgs/TaiJiLink_1.jpg",
+          "assets/portfolio/Products_Imgs/TaiJiLink_2.jpg",
+          "assets/portfolio/Products_Imgs/TaiJiLink_3.jpg",
+          "assets/portfolio/Products_Imgs/TaiJiLink_4.jpg",
+          "assets/portfolio/Products_Imgs/TaiJiLink_5.jpg"
+        ],
+        "description": "It's a slot machine made in C++, using <a href='https://www.libsdl.org/index.php' target='_blank'>SDL2</a> to render the animation. I was a freelancer and fouced on all of the game flow.",
+        "moreDetails": [
+          "Implement finite state machine to control the game flow.",
+          "Shorten the RAM usage by playing animations between normal mode and TaiJi mode with <a href='https://www.ffmpeg.org/doxygen/trunk/index.html' target='_blank'>FFmpeg</a>.",
+          "Implement TaiJi mode mechanism.",
+          "Animate the dragon by cycling through multiple images.",
+          "Play animations (e.g., prize-winning, icons, lightning, lightning strike).",
+          "Display winning messages."
+        ],
+        "hashTags": [
+          "XSG",
+          "Arcade",
+          "C++",
+          "SDL2"
+        ],
+        "videoLinks": [
+          "https://www.youtube.com/watch?v=pmcT1hrIHCI",
+          "https://youtu.be/oSm_KRvSlu0?t=25"
+        ],
+        "code": "",
+        "demo": "",
+        "documents": {}
+      },
+      {
+        "id": "Products_T3D_APP",
+        "title": "T3D APP",
+        "images": [
+          "assets/portfolio/Products_Imgs/T3D_1.jpg",
+          "assets/portfolio/Products_Imgs/T3D_2.jpg",
+          "assets/portfolio/Products_Imgs/T3D_3.jpg"
+        ],
+        "description": "It's a cross-plaform app which is used in the way of combining with the light-based 3D printer. This app prints each tangent plane of the model as one image through the server.",
+        "moreDetails": [
+          "Implement workflow in the app using finite state machine.",
+          "Implement a class to connect for the server using post and get.",
+          "Decode the server json message and download the image from server.",
+          "Implement a tool to setup the printing item (e.g., item's name, item's image) on web.",
+          "Implement each tangent plane of single object printing process.",
+          "Implement each tangent plane of multiple object printing process."
+        ],
+        "hashTags": [
+          "T3D",
+          "Unity3D",
+          "Academia-Industry Collaboration",
+          "Teamwork"
+        ],
+        "videoLinks": [
+          "https://www.youtube.com/watch?v=cVpvsGNDhe0",
+          "https://www.facebook.com/myt3d/videos/225243521288234/",
+          "https://www.facebook.com/myt3d/videos/261967084282544/"
+        ],
+        "code": "",
+        "demo": "",
+        "documents": {
+          "Kickstarter": "https://www.kickstarter.com/projects/906506734/t3d-the-worlds-first-mobile-multifunction-3d-print",
+          "AppStore": "https://itunes.apple.com/tw/app/t3d-taiwan3d/id1367337682?mt=8",
+          "Web": "http://myt3d.com/index_en.php"
+        }
+      }
+    ]
+  },
+  {
+    "id": "Unity",
+    "title": "Unity",
+    "projects": [
+      {
+        "id": "Unity_Regained_Color",
+        "title": "Regained Color",
+        "images": [
+          "assets/portfolio/Unity_Imgs/RegainedColor_1.jpg",
+          "assets/portfolio/Unity_Imgs/RegainedColor_2.jpg",
+          "assets/portfolio/Unity_Imgs/RegainedColor_3.jpg",
+          "assets/portfolio/Unity_Imgs/RegainedColor_4.jpg",
+          "assets/portfolio/Unity_Imgs/RegainedColor_5.jpg"
+        ],
+        "description": "This project won the <b>Best Creative Award</b> in <b>2015 NTUST Mobile Design Game</b>. It's a 2D puzzle game that uses light and color to solve the puzzle. If the same color light illuminate the barrier, it makes the barrier invisible.",
+        "moreDetails": [
+          "Integrated teammates code, and made sure it can work properly.",
+          "Implemented the mechanism in Chapter 1. Same color light makes white or same color barrier invisible.",
+          "Implemented the mechanism in Chapter 2. Player can use painter or water ball to paint the background for solving the puzzle."
+        ],
+        "hashTags": [
+          "Unity3D",
+          "2015 Mobile Design Game",
+          "Best Creative Award",
+          "Teamwork"
+        ],
+        "videoLinks": [
+          "https://youtu.be/f2IHUb2Psds"
+        ],
+        "code": "",
+        "demo": "",
+        "documents": {
+          "Design Document": "assets/portfolio/Unity_Doc/RegainedColor_DesignDocument.pdf"
+        }
+      },
+      {
+        "id": "Unity_Career_Introduction_Game",
+        "title": "Career Introduction Game",
+        "images": [
+          "assets/portfolio/Unity_Imgs/CareerInro_1.jpg",
+          "assets/portfolio/Unity_Imgs/CareerInro_2.jpg",
+          "assets/portfolio/Unity_Imgs/CareerInro_3.jpg",
+          "assets/portfolio/Unity_Imgs/CareerInro_4.jpg",
+          "assets/portfolio/Unity_Imgs/CareerInro_5.jpg"
+        ],
+        "description": "The main purpose of this game is letting the students in junior high know what skills are needed in different careers, and how much they can earn in this field in Taiwan. It's a seven-member project for the designer's exhibtion in 2015.",
+        "moreDetails": [
+          "Implemented the whole game mechanism.",
+          "Used Unity3D to build entire WebGL games.",
+          "Communicated with five graphic designers, one audio designer."
+        ],
+        "hashTags": [
+          "Unity3D",
+          "Designer Exhibtion",
+          "WebGL",
+          "Teamwork"
+        ],
+        "videoLinks": [
+          "https://youtu.be/DxqkYNmSDFM"
+        ],
+        "code": "https://github.com/Darkgrouptw/CareerIntroduction",
+        "demo": "https://jin-yang-lin.herokuapp.com/Rules/Details/Unity_Doc/CareerIntroduction/",
+        "documents": {
+          "GameDemo": "https://jin-yang-lin.herokuapp.com/Rules/Details/Unity_Doc/CareerIntroduction/",
+          "Brandbook": "assets/portfolio/Unity_Doc/CI_Brandbook.pdf",
+          "Poster": "assets/portfolio/Unity_Doc/CI_Poster.jpg"
+        }
+      },
+      {
+        "id": "Unity_Incremental_Instant_Radiosity",
+        "title": "Incremental Instant Radiosity",
+        "images": [
+          "assets/portfolio/Unity_Imgs/IRR_1.jpg",
+          "assets/portfolio/Unity_Imgs/IRR_2.jpg",
+          "assets/portfolio/Unity_Imgs/IRR_3.jpg"
+        ],
+        "description": "It's a course project for learning the fundmental idea about global illumination. This method uses virtual point lights (VPLs) to simulate it. It deletes and add VPLs by contribution (A value calculated by the formula in paper) in each frame.",
+        "moreDetails": [
+          "Calculated the most important VPLs from a light (This project uses 64 VPLs).",
+          "Used <a href='https://opencv.org/' target='_blank'>OpenCV</a> to calculate the Voronoi diagram for meansuring the contribution of each VPL.",
+          "Used raycast to get the VPLs location in 3D space.",
+          "It's really slow to raycast a color on the scene, so our team copied the scene, took a picture from the light view, and got VPLs color from the picture."
+        ],
+        "hashTags": [
+          "Unity3D",
+          "CourseProject"
+        ],
+        "videoLinks": [
+          "https://youtu.be/rOn0F2wk4mo"
+        ],
+        "code": "https://github.com/Darkgrouptw/Incremental-Instant-Radiosity",
+        "demo": "",
+        "documents": {}
+      },
+      {
+        "id": "Unity_Cloth_Simulation",
+        "title": "Cloth Simulation",
+        "images": [
+          "assets/portfolio/Unity_Imgs/ClothSim_1.jpg",
+          "assets/portfolio/Unity_Imgs/ClothSim_2.jpg"
+        ],
+        "description": "It's a course project for learning the basic of cloth simulation that uses the mass-spring model. In this project, we implemented Eular, Runge Kutta 2nd order and Runge Kutta 4th order.",
+        "moreDetails": [
+          "Simulated the spring model for the cloth.",
+          "Implemented Eular method.",
+          "Implemented Runge-Kutta 2th order method.",
+          "Implemented Runge-Kutta 4th order method."
+        ],
+        "hashTags": [
+          "Unity3D",
+          "CourseProject"
+        ],
+        "videoLinks": [
+          "https://youtu.be/byPXAFsMgBY"
+        ],
+        "code": "https://github.com/Darkgrouptw/Cloth-Simulation",
+        "demo": "",
+        "documents": {}
+      },
+      {
+        "id": "Unity_BVH_Motion_Path",
+        "title": "BVH Motion Path",
+        "images": [
+          "assets/portfolio/Unity_Imgs/BVH_1.jpg",
+          "assets/portfolio/Unity_Imgs/BVH_2.jpg",
+          "assets/portfolio/Unity_Imgs/BVH_3.jpg",
+          "assets/portfolio/Unity_Imgs/BVH_2.jpg",
+          "assets/portfolio/Unity_Imgs/BVH_3.jpg"
+        ],
+        "description": "It's a course project for learning how to dealing with the motion capture data which is BVH files. We implemented motion blending, retargeting for displaying.",
+        "moreDetails": [
+          "Read BVH files.",
+          "Handled error messages.",
+          "Reset the position offset from BVH files to the ground.",
+          "Retargeted those joints that did not match from BVH files to specific model.",
+          "Implemented a Unity list to display the animation of BVH files."
+        ],
+        "hashTags": [
+          "Unity3D",
+          "CourseProject"
+        ],
+        "videoLinks": [
+          "https://youtu.be/DEfMHvQ7OSM",
+          "https://youtu.be/q852AfkuJsE"
+        ],
+        "code": "https://github.com/Darkgrouptw/BVH-Motion-Path",
+        "demo": "",
+        "documents": {}
+      },
+      {
+        "id": "Unity_2nd_Screen_Research_App",
+        "title": "2nd Screen Research App",
+        "images": [
+          "assets/portfolio/Unity_Imgs/EyeTacking_1.jpg",
+          "assets/portfolio/Unity_Imgs/EyeTacking_2.jpg",
+          "assets/portfolio/Unity_Imgs/EyeTacking_3.jpg",
+          "assets/portfolio/Unity_Imgs/EyeTacking_4.jpg",
+          "assets/portfolio/Unity_Imgs/EyeTacking_5.jpg"
+        ],
+        "description": "It's a research app that focuses on how the second sceen (e.g., tablets) helps people more understanding the TV show. It uses Tobii eye tracking device to track user's eyes, and helps designers to analyze it.",
+        "moreDetails": [
+          "Implemented entire app's workflow.",
+          "Connected Tobii api to get user's eye position.",
+          "Connected Windows SDK to control the mouse position by eye position.",
+          "Implemented <b>double exponential filter</b> to smooth the shaking problem in eye position.",
+          "When a user stares at a button for few seconds, the program automatic clicks the button.",
+          "Wrote the eye position in CSV file and converted it into heat map."
+        ],
+        "hashTags": [
+          "Unity3D",
+          "Research",
+          "Scholarship of National Science Council"
+        ],
+        "videoLinks": [],
+        "code": "https://github.com/Darkgrouptw/EyeTracker",
+        "demo": "",
+        "documents": {}
+      },
+      {
+        "id": "Unity_Navigation_Research_App",
+        "title": "Navigation Research App",
+        "images": [
+          "assets/portfolio/Unity_Imgs/Nav_1.jpg",
+          "assets/portfolio/Unity_Imgs/Nav_2.jpg",
+          "assets/portfolio/Unity_Imgs/Nav_3.jpg"
+        ],
+        "description": "It's a research app that navigates the direction of goals in different ways. We ask users with several questions, and find the best way to navigate in 3D world.",
+        "moreDetails": [
+          "Implemented seven types of situation to navigate the 3D world.",
+          "Implemented entire app's workflow.",
+          "Collaborated and communciated with designers."
+        ],
+        "hashTags": [
+          "Unity3D",
+          "Research",
+          "Scholarship of National Science Council"
+        ],
+        "videoLinks": [],
+        "code": "https://github.com/Darkgrouptw/Navigation-Research-App",
+        "demo": "",
+        "documents": {}
+      },
+      {
+        "id": "Unity_Accident_Insurance_Recorder_A",
+        "title": "Accident Insurance Recorder A",
+        "images": [
+          "assets/portfolio/Unity_Imgs/Recorder_1.jpg",
+          "assets/portfolio/Unity_Imgs/Recorder_2.jpg",
+          "assets/portfolio/Unity_Imgs/Recorder_3.jpg",
+          "assets/portfolio/Unity_Imgs/Recorder_4.jpg",
+          "assets/portfolio/Unity_Imgs/Recorder_5.jpg"
+        ],
+        "description": "It's an app that collaborates with Department of Finance (NTUST). This goal is to shorten the settlement time of insurance claim in car accident. Basically, when a car accident happens, it will help you take pictures or videos. After filling the forms, it tells you how to finish the insurance progress.",
+        "moreDetails": [
+          "Implemented the entire app's workflow.",
+          "Got the api from server side.",
+          "Posted the pictures and videos to server side.",
+          "Called the IOS api through <a href='https://assetstore.unity.com/packages/tools/integration/ios-native-pro-119175'>IOS Native</a> to open the camera."
+        ],
+        "hashTags": [
+          "Unity3D",
+          "CourseProject",
+          "Teamwork"
+        ],
+        "videoLinks": [],
+        "code": "https://github.com/Darkgrouptw/Accident-insurance-reocorder-app",
+        "demo": "",
+        "documents": {}
+      }
+    ]
+  },
+  {
+    "id": "Cplusplus",
+    "title": "C++ (QT / OpenGL / CUDA)",
+    "projects": [
+      {
+        "id": "Cplusplus_Racing_AI_by_Neural_Network",
+        "title": "Racing AI by Neural Network",
+        "images": [
+          "assets/portfolio/Cplusplus_Imgs/NNRacing_1.jpg",
+          "assets/portfolio/Cplusplus_Imgs/NNRacing_2.jpg",
+          "assets/portfolio/Cplusplus_Imgs/NNRacing_3.jpg"
+        ],
+        "description": "It's a course project that implements the Artificial Neural Network (NN) in <a href='https://en.wikipedia.org/wiki/CUDA'>Cuda</a>. The goal of this project lets AI play the Racing Game. AI will get five direction distance by raycasting, and decide the value of steering, throttle, and brakes. I did implement <b>behavior tree</b> for racing AI. However, there are a lot of problems (e.g., It can't run too fast in the game. The code is not stable) not been solved.",
+        "moreDetails": [
+          "Implement car controller for NN.",
+          "Implement NN in Cuda.",
+          "Communicate with C++ in Unity.",
+          "Record data played by experts to let AI train.",
+          "Train the NN by <a href='https://en.wikipedia.org/wiki/Gradient_descent'>Gradient Descent</a>.",
+          "Implement behavior tree AI (tradition AI)."
+        ],
+        "hashTags": [
+          "Cuda",
+          "Unity",
+          "CourseProject"
+        ],
+        "videoLinks": [
+          "https://youtu.be/yKYfCMfLMCg"
+        ],
+        "code": "https://github.com/Darkgrouptw/Neural-Network-in-CUDA-for-Racing-Game/",
+        "demo": "",
+        "documents": {}
+      },
+      {
+        "id": "Cplusplus_OpenGL_Blending_Map",
+        "title": "OpenGL Blending Map",
+        "images": [
+          "assets/portfolio/Cplusplus_Imgs/BlendingMap_1.jpg",
+          "assets/portfolio/Cplusplus_Imgs/BlendingMap_2.jpg"
+        ],
+        "description": "The goal of this project isto experience the muli-texture blending in <a href='https://www.opengl.org/'>OpenGL 4</a> which is different from OpenGL 1. It's need to blend several textures to <a href='https://www.khronos.org/opengl/wiki/Fragment_Shader'>Fragment Shader</a> at the same time, and render it by UV.",
+        "moreDetails": [
+          "Implement blending map technic with reference to <a href='https://www.youtube.com/watch?v=O9v6olrHPwI&list=PLRIWtICgwaX0u7Rf9zkZhLoLuZVfUksDP&index=21'>this</a>.",
+          "Implement height map technic.",
+          "Use QT for OpenGL kernel."
+        ],
+        "hashTags": [
+          "OpenGL",
+          "C++",
+          "QT5"
+        ],
+        "videoLinks": [
+          "https://youtu.be/u-nJ6DG9j2U"
+        ],
+        "code": "https://github.com/Darkgrouptw/OpenGL-Blending-Map",
+        "demo": "",
+        "documents": {}
+      },
+      {
+        "id": "Cplusplus_Cuda_Demoscene",
+        "title": "Cuda Demoscene",
+        "images": [
+          "assets/portfolio/Cplusplus_Imgs/CudaDemoscene_1.jpg",
+          "assets/portfolio/Cplusplus_Imgs/CudaDemoscene_2.jpg",
+          "assets/portfolio/Cplusplus_Imgs/CudaDemoscene_3.jpg"
+        ],
+        "description": "It's a course project made of <a href='https://en.wikipedia.org/wiki/CUDA'>Cuda</a>. In this project, teaching assistant provided a converter to Y4M video format. Thererfore, I made the demoscene by myself. Parallelizing things (e.g. raindrops, numbers, reflection of rainning drop) is Cuda's advantage.  In this method, things will be done faster.",
+        "moreDetails": [
+          "Implement orthographic camera in Cuda.",
+          "Implement random raindrops.",
+          "Implement numbers and words in <a href='https://en.wikipedia.org/wiki/Seven-segment_display'>seven-segment display</a>.",
+          "Implement simple physics. When the rain hits things, it will bounce to another direction."
+        ],
+        "hashTags": [
+          "Cuda",
+          "AI",
+          "C++",
+          "CourseProject"
+        ],
+        "videoLinks": [
+          "https://youtu.be/1KmVRg2jWnA"
+        ],
+        "code": "https://github.com/Darkgrouptw/Cuda-Demoscene",
+        "demo": "",
+        "documents": {}
+      },
+      {
+        "id": "Cplusplus_3D_House_Interlocking",
+        "title": "3D House Interlocking",
+        "images": [
+          "assets/portfolio/Cplusplus_Imgs/Interlocking_1.jpg",
+          "assets/portfolio/Cplusplus_Imgs/Interlocking_2.jpg",
+          "assets/portfolio/Cplusplus_Imgs/Interlocking_3.jpg",
+          "assets/portfolio/Cplusplus_Imgs/Interlocking_4.jpg",
+          "assets/portfolio/Cplusplus_Imgs/Interlocking_5.jpg"
+        ],
+        "description": "In 3D printing, the model size is restricted to the 3D printer size. It can't print larger than the 3D printer. Hence, in this project, we split 3D models in small pieces with interlockings. They can be assembled together.",
+        "moreDetails": [
+          "Implement models interlocking, manipulate it by <a href='https://www.openmesh.org/'>OpenMesh</a>, and preview it in UI mode.",
+          "Implement several rules (e.g., How to generate the interlocks on the floor? How to generate the interlock if the models with windows?) between each parts.",
+          "Implement the execution file into console that could be called by server.",
+          "Implement a parameter's reader to read interlock parameters between different machines.",
+          "Implement restrictions to delete if any parts is too small to print.",
+          "Combine the corner parts to improve the stability."
+        ],
+        "hashTags": [
+          "C++",
+          "QT5",
+          "OpenMesh",
+          "Scholarship of National Science Council"
+        ],
+        "videoLinks": [
+          "https://youtu.be/flmMsYK-GNA"
+        ],
+        "code": "https://github.com/Darkgrouptw/3DHouse-InterLocking",
+        "demo": "",
+        "documents": {}
+      },
+      {
+        "id": "Cplusplus_Periodontal_Inspection",
+        "title": "Periodontal Inspection",
+        "images": [
+          "assets/portfolio/Cplusplus_Imgs/Periodontal_1.jpg",
+          "assets/portfolio/Cplusplus_Imgs/Periodontal_2.jpg",
+          "assets/portfolio/Cplusplus_Imgs/Periodontal_3.jpg",
+          "assets/portfolio/Cplusplus_Imgs/Periodontal_4.jpg"
+        ],
+        "description": "This work develops a non-invasive periodontal inspection framework based on gum-penetrative optical coherence tomography (OCT) without high radiation.",
+        "moreDetails": [
+          "Implement <a href='https://en.wikipedia.org/wiki/Active_contour_model'>Snake segmentation</a> with consideration the neighboring slices to locate regions possibly effect.",
+          "Implement OCT Image Network to predict periodontal disease.",
+          "Implement a system to update OCT scan images to <a href='https://www.nvidia.com/en-us/data-center/dgx-systems/'>DGX station</a> in order to shorten excution time.",
+          "Implement a <a href='https://rosettacode.org/wiki/Zhang-Suen_thinning_algorithm'>thinning algorithm</a> in order to get border between teeth and gingiva."
+        ],
+        "hashTags": [
+          "C++",
+          "QT5",
+          "Tensorflow",
+          "AI",
+          "Research"
+        ],
+        "videoLinks": [],
+        "code": "https://github.com/Darkgrouptw/DentistProject",
+        "demo": "",
+        "documents": {
+          "Paper": "http://localhost/AboutMe/Papers/sensors-636299.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "Tensorflow",
+    "title": "Tensorflow(Python)",
+    "projects": [
+      {
+        "id": "Tensorflow_Mountain_Car_in_DQN",
+        "title": "Mountain Car in DQN",
+        "images": [
+          "assets/portfolio/Tensorflow_Imgs/MountainCar_DQN_1.jpg",
+          "assets/portfolio/Tensorflow_Imgs/MountainCar_DQN_2.jpg",
+          "assets/portfolio/Tensorflow_Imgs/MountainCar_DQN_3.jpg"
+        ],
+        "description": "<div class='alert alert-danger' role='alert'>This project has not been optimized yet.</div>The goal of this project is to solve the <a href='https://en.wikipedia.org/wiki/Mountain_car_problem'>Mountain Car problem</a>, and I solved this problem in <a href='https://en.wikipedia.org/wiki/Q-learning'>Deep Q Network</a>. This method is based on Q Learning. In the beginning, AI explores different actions in different observation. If AI achieves the goal, AI remembers those actions, and choose it more often next time.",
+        "moreDetails": [
+          "Implement DQN reference to this <a href='https://morvanzhou.github.io/tutorials/machine-learning/reinforcement-learning/4-1-DQN1/'>article</a> in Tensorflow2",
+          "Get the action, reward, and observation from <a href='https://gym.openai.com/envs/MountainCar-v0/'>OpenAI Gym</a>.",
+          "Change the reward in order to coverge faster."
+        ],
+        "hashTags": [
+          "Tensorflow",
+          "AI"
+        ],
+        "videoLinks": [
+          "https://youtu.be/-iLPBsYOnFk"
+        ],
+        "code": "https://github.com/Darkgrouptw/RLAgent_OpenAIGym/tree/master/MountainCar-DeepQNetwork",
+        "demo": "",
+        "documents": {}
+      },
+      {
+        "id": "Tensorflow_Cartpole_in_Policy_Gradient",
+        "title": "Cartpole in Policy Gradient",
+        "images": [
+          "assets/portfolio/Tensorflow_Imgs/Cartpole_PG_1.jpg",
+          "assets/portfolio/Tensorflow_Imgs/Cartpole_PG_2.jpg",
+          "assets/portfolio/Tensorflow_Imgs/Cartpole_PG_3.jpg"
+        ],
+        "description": "<div class='alert alert-warning' role='alert'>This project was tested on Tensorflow 1.4.</div>The goal of this project is to solve the <a href='https://en.wikipedia.org/wiki/Inverted_pendulum'>Cartpole</a>. AI needs to control the force to the cart, and prevents it from falling over. Policy Gradient is according to the final reward (Whether it reaches the goal or not). It decays the reward from end to start, and choose the correct actions.",
+        "moreDetails": [
+          "Implement <a href='http://www.scholarpedia.org/article/Policy_gradient_methods'>Policy Graident</a> in Tensorflow 1.4.",
+          "Get the action, reward and observation from <a href=''https://gym.openai.com/envs/CartPole-v1/'>OpenAI Gym</a>."
+        ],
+        "hashTags": [
+          "Tensorflow",
+          "AI"
+        ],
+        "videoLinks": [],
+        "code": "https://github.com/Darkgrouptw/RLAgent_OpenAIGym/tree/master/Cartpole-PolicyGradient",
+        "demo": "",
+        "documents": {}
+      },
+      {
+        "id": "Tensorflow_Handwriting_recognition_in_NN",
+        "title": "Handwriting recognition in NN",
+        "images": [
+          "assets/portfolio/Tensorflow_Imgs/MNIST_1.jpg"
+        ],
+        "description": "In this project, we input a handwriting images. Neural Network recognizes the numbers. Our dataset is from <a href='http://yann.lecun.com/exdb/mnist/'>MNIST</a>. It has 60000 training data, 10000 testing data, and the image size is 28x28. The Neural Network is using two convolution layers to gather information from a image and two dense layers to flatten the result to number.",
+        "moreDetails": [
+          "Implement Neural Network in Tensorflow 2.",
+          "Use <a href='https://en.wikipedia.org/wiki/Softmax_function'>Softmax function</a>, <a href='https://en.wikipedia.org/wiki/Rectifier_(neural_networks)'>ReLU function</a>, <a href='https://en.wikipedia.org/wiki/Convolutional_neural_network'>convolution layer</a>, dense layer and <a href='https://en.wikipedia.org/wiki/Stochastic_gradient_descent#Adam'>Adam optimizer</a> to solve the problems.",
+          "Read MNIST images by tf.keras.datasets.mnist"
+        ],
+        "hashTags": [
+          "Tensorflow",
+          "AI"
+        ],
+        "videoLinks": [],
+        "code": "https://github.com/Darkgrouptw/RLAgent_OpenAIGym/tree/master/TF2%20Test",
+        "demo": "",
+        "documents": {}
+      }
+    ]
+  },
+  {
+    "id": "Web",
+    "title": "Web",
+    "projects": [
+      {
+        "id": "Web_SmartFoxServer_BinaryReader_in_Golang",
+        "title": "SmartFoxServer BinaryReader in Golang",
+        "images": [
+          "assets/portfolio/Web_Imgs/SFS_BinaryReader_Workflow.jpg"
+        ],
+        "description": "A smartfoxserver binary reader in Golang.",
+        "moreDetails": [
+          "Updating..."
+        ],
+        "hashTags": [
+          "Golang",
+          "SmartFoxServer"
+        ],
+        "videoLinks": [],
+        "code": "https://github.com/Darkgrouptw/SmartFoxServer-BinaryReader-In-Golange",
+        "demo": "",
+        "documents": {}
+      },
+      {
+        "id": "Web_3D_House",
+        "title": "3D House",
+        "images": [
+          "assets/portfolio/Web_Imgs/3DHouse_1.jpg",
+          "assets/portfolio/Web_Imgs/3DHouse_2.jpg",
+          "assets/portfolio/Web_Imgs/3DHouse_3.jpg",
+          "assets/portfolio/Web_Imgs/3DHouse_4.jpg"
+        ],
+        "description": "It's made in WebGL (<a href='http://scenejs.org/' target='_blank'>SceneJS</a>). In this project, user can custom their houses (e.g. Change windows position, roof style, multi layers). When they press the print button on the web, it sends a message to Interlock program which I made. It splits the models into small models with interlocks, and prints it by mulitple 3D printers parallelly. It's a five-member project.",
+        "moreDetails": [
+          "Implement PHP file reader to read different XML files.",
+          "Create models and display the entire scene on SceneJS.",
+          "Cooperate with the people in how to send message from the server to multiple 3D printer.",
+          "Export holistic scene into a XML file."
+        ],
+        "hashTags": [
+          "WebGL",
+          "Scholarship of National Science Council"
+        ],
+        "videoLinks": [
+          "https://youtu.be/0dssYN3vzzY"
+        ],
+        "code": "https://github.com/Darkgrouptw/3DHouse",
+        "demo": "",
+        "documents": {
+          "Demo": "http://graphics.csie.ntust.edu.tw/pub/3D-House-master/draw.php?XML=example"
+        }
+      }
+    ]
+  },
+  {
+    "id": "Books",
+    "title": "Books",
+    "projects": [
+      {
+        "id": "Books_OpenGL_Introudction（Chapter_10_and_13）",
+        "title": "OpenGL Introudction（Chapter 10 and 13）",
+        "images": [
+          "assets/portfolio/Books_Imgs/OpenGL_1.jpg",
+          "assets/portfolio/Books_Imgs/OpenGL_2.jpg",
+          "assets/portfolio/Books_Imgs/OpenGL_3.jpg",
+          "assets/portfolio/Books_Imgs/OpenGL_4.jpg"
+        ],
+        "description": "This book tells about OpenGL 4.x. I wrote Chapter 10 and 13. There are about local illumination model, and material parameters (e.g., Ka, Kd, Ks), and toon shading. Both of them are include the example code, code explaination, and images. Please read the <a href='https://github.com/Darkgrouptw/ShaderBook-Shading'>github</a> for more details.<br><br> The ISBN is 9789863125112.",
+        "moreDetails": [
+          "Implement <a href='https://graphics.fandom.com/wiki/Flat_shading'>flat shading</a>.",
+          "Implement <a href='https://en.wikipedia.org/wiki/Gouraud_shading'>gouraud shading</a>.",
+          "Implement <a href='https://en.wikipedia.org/wiki/Phong_shading'>phong shading</a>.",
+          "Implement <a href='https://en.wikipedia.org/wiki/Normal_mapping'>normal mapping</a>.",
+          "Implement <a href='https://en.wikipedia.org/wiki/Displacement_mapping'>displacement mapping</a>.",
+          "Implement <a href='https://en.wikipedia.org/wiki/Cel_shading'>toon shading</a>."
+        ],
+        "hashTags": [
+          "Books",
+          "Unity3D"
+        ],
+        "videoLinks": [
+          "https://youtu.be/69bhIAFV5GQ",
+          "https://youtu.be/44PPpQIT7sw",
+          "https://youtu.be/w2ivtbvvOM0"
+        ],
+        "code": "https://github.com/Darkgrouptw/ShaderBook-Shading",
+        "demo": "",
+        "documents": {
+          "Proofreading": "assets/portfolio/Books_Doc/OpenGL_Ch10.pdf",
+          "Bookstore": "https://www.books.com.tw/products/0010797474"
+        }
+      },
+      {
+        "id": "Books_Unity_Introduction（Chapter_3）",
+        "title": "Unity Introduction（Chapter 3）",
+        "images": [
+          "assets/portfolio/Books_Imgs/Unity_1.jpg",
+          "assets/portfolio/Books_Imgs/Unity_2.jpg",
+          "assets/portfolio/Books_Imgs/Unity_3.jpg"
+        ],
+        "description": "This is a book that introduces the Unity 5.6 to the newbie. I wrote chapter 3 which it's about Unity GUI. The new system came out in Unity 5.x.<br><br> The ISBN is 9789863123552.",
+        "moreDetails": [
+          "Implement a Unity GUI program that helps the newbie learn about it."
+        ],
+        "hashTags": [
+          "Books",
+          "Unity3D"
+        ],
+        "videoLinks": [],
+        "code": "",
+        "demo": "",
+        "documents": {
+          "Bookstore": "https://www.books.com.tw/products/0010723988"
+        }
+      }
+    ]
+  }
+]

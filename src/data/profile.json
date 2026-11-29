@@ -1,0 +1,48 @@
+{
+  "name": "Jin-Yang Lin",
+  "greeting": "Hi, I’m Jin-Yang Lin.",
+  "role": "I’m a gameplay programmer.",
+  "keywords": "Graphics, Shader, Render pipeline",
+  "subtitle": "Those three words are the best keywords that describe me.",
+  "skills": {
+    "expert": [
+      "Unity3D (C#)",
+      "GLSL",
+      "C/C++ (QT / OpenGL / CUDA)",
+      "Python (Tensorflow)",
+      "OpenGL"
+    ],
+    "goodAt": [
+      "WebGL",
+      "HTML5",
+      "PHP",
+      "Qt"
+    ],
+    "ok": [
+      "Android (Java)",
+      "iOS (Swift)",
+      "Javascript",
+      "jQuery"
+    ]
+  },
+  "links": [
+    {
+      "label": "CV",
+      "url": "https://drive.google.com/file/d/1V0-fVQYLMnxphhKx64zhQoy7i6tgoVcH/view?usp=share_link",
+      "type": "cv",
+      "disabled": false
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/jin-yang-lin/",
+      "type": "linkedin",
+      "disabled": false
+    },
+    {
+      "label": "Facebook",
+      "url": "https://www.facebook.com/abchopeflyhigh",
+      "type": "facebook",
+      "disabled": true
+    }
+  ]
+}
