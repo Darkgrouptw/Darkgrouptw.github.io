@@ -38,13 +38,20 @@ export interface ProjectRef {
   label: string;
 }
 
+export interface TimelineProduct {
+  name: string;
+  url?: string;
+}
+
+export type TimelineProductEntry = string | TimelineProduct;
+
 export interface TimelineItem {
   period: string;
   title: string;
   organization: string;
   organizationUrl: string;
   location: string;
-  products?: string[];
+  products?: TimelineProductEntry[];
   description?: string;
   highlights?: TimelineBullet[];
   groups?: TimelineGroup[];

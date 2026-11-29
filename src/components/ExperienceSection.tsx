@@ -95,14 +95,34 @@ export function ExperienceSection({ sections, onOpenProject }: ExperienceSection
                           <span className="font-mono text-[11px] font-semibold tracking-wider text-slate-400 uppercase">
                             Products
                           </span>
-                          {item.products.map((product) => (
-                            <span
-                              key={product}
-                              className="rounded-md border border-[#50b4c8]/30 bg-[#50b4c8]/10 px-2.5 py-0.5 font-mono text-xs font-medium text-[#8fd8e6]"
-                            >
-                              {product}
-                            </span>
-                          ))}
+                          {item.products.map((product) => {
+                            const name = typeof product === 'string' ? product : product.name;
+                            const url = typeof product === 'string' ? undefined : product.url;
+
+                            if (url) {
+                              return (
+                                <a
+                                  key={name}
+                                  href={url}
+                                  target="_blank"
+                                  rel="noreferrer"
+                                  className="inline-flex items-center gap-1 rounded-md border border-[#50b4c8]/30 bg-[#50b4c8]/10 px-2.5 py-0.5 font-mono text-xs font-medium text-[#8fd8e6] transition hover:border-[#50b4c8]/70 hover:bg-[#50b4c8]/20 hover:text-white"
+                                >
+                                  {name}
+                                  <ArrowUpRight className="h-3 w-3" />
+                                </a>
+                              );
+                            }
+
+                            return (
+                              <span
+                                key={name}
+                                className="rounded-md border border-[#50b4c8]/30 bg-[#50b4c8]/10 px-2.5 py-0.5 font-mono text-xs font-medium text-[#8fd8e6]"
+                              >
+                                {name}
+                              </span>
+                            );
+                          })}
                         </div>
                       )}
 
